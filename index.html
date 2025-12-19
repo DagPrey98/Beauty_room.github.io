@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Маникюр | Портфолио</title>
+  <style>
+    :root {
+      --khaki: #7a8450;
+      --turquoise: #6fa8a1;
+      --mustard: #d1a23c;
+      --cream: #f6f3ee;
+      --warm-brown: #5a4a42;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--cream);
+      color: var(--warm-brown);
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--khaki), var(--turquoise));
+      padding: 40px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--khaki);
+      margin-bottom: 20px;
+    }
+
+    /* Портфолио */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery div {
+      background-color: white;
+      border-radius: 12px;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #999;
+      font-size: 14px;
+    }
+
+    /* Цены */
+    .prices {
+      background-color: white;
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .price-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dashed #ddd;
+      padding: 10px 0;
+    }
+
+    /* Контакты */
+    .contacts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .contact-card {
+      flex: 1 1 250px;
+      background-color: var(--turquoise);
+      color: white;
+      padding: 20px;
+      border-radius: 16px;
+    }
+
+    footer {
+      background-color: var(--khaki);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: var(--mustard);
+      color: white;
+      text-decoration: none;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Маникюр с заботой</h1>
+    <p>Аккуратный маникюр • Уютная атмосфера • Индивидуальный подход</p>
+  </header>
+
+  <section>
+    <h2>Мои работы</h2>
+    <div class="gallery">
+      <img src="photo1.jpg" alt="Маникюр работа 1" />
+      <img src="photo2.jpg" alt="Маникюр работа 2" />
+      <img src="photo3.jpg" alt="Маникюр работа 3" />
+      <img src="photo4.jpg" alt="Маникюр работа 4" />
+      <img src="photo5.jpg" alt="Маникюр работа 5" />
+    </div>
+    <p style="margin-top:20px;">Больше примеров можете посмотреть на моей страничке в VK (@lily_avetisyan)</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Цены</h2>
+    <p>Актуальные цены вы можете узнать, написав мне в VK или Telegram.</p>
+  </section>
+
+  <section>
+    <h2>Консультация и вопросы</h2>
+    <div class="contacts">
+      <div class="contact-card">
+        <h3>Написать мне</h3>
+        <p>Вы можете задать вопрос или записаться на маникюр</p>
+        <a class="btn" href="https://t.me/Lily_Beauty_zv">Telegram</a>
+        <a class="btn" href="#">VK</a>
+      </div>
+      <div class="contact-card" style="background-color: var(--mustard);">
+        <h3>Telegram</h3>
+        <p>@Lily_Beauty_zv</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© Мастер маникюра</p>
+  </footer>
+
+</body>
+</html>
